@@ -22,7 +22,7 @@ ScoreMaxId
             ScoreMaxId(PlayerScore *play);
             ScoreMaxId(*play);//Envia un puntero de arreglo y retorna el Id que tiene el Score más alto
 
-ScoreMixId
+ScoreMinId
 
             ScoreMinId(PlayerScore *play);
             ScoreMinId(*play);//Envia un puntero de arreglo y retorna el Id que tiene el Score más bajo
